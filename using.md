@@ -1,4 +1,5 @@
 ## Using
+[<--- Home](Home)<br>
 Run main.py after installation.
 ### Options:
 - Open file (Ctrl+o) - open file for editing
